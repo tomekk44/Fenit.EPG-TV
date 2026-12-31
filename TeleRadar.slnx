@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="TeleRadar.Api.Tests/TeleRadar.Api.Tests.csproj" />
+  <Project Path="TeleRadar.Api/TeleRadar.Api.csproj" />
+  <Project Path="TeleRadar.Data/TeleRadar.Data.csproj" />
+</Solution>

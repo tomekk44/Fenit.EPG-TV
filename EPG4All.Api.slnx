@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="EPG4All.Api.Tests/EPG4All.Api.Tests.csproj" />
-  <Project Path="EPG4All.Api/EPG4All.Api.csproj" />
-</Solution>

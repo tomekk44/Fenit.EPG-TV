@@ -1,0 +1,4 @@
+App_Data/
+appsettings.Production.json
+appsettings.Local.json
+appsettings.Development.json
